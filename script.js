@@ -25,7 +25,7 @@ const products = [
     { name: "Consumer Drone", image: "https://images.unsplash.com/photo-1507582020474-9a35b7d455d9?q=80&w=500", isDualUse: true },
     { name: "Diesel Generator", image: "https://www.auto-service.be/assets/media/29748/diesel-generator-geluidsgedempt-230v400v-10kva-3.jpg", isDualUse: false },
     { name: "Digital Oscilloscope", image: "https://be.farnell.com/productimages/large/en_GB/3228047-40.jpg", isDualUse: true },
-    { name: "Nickel Alloy", image: "https://specialpipingmaterials.com/wp-content/uploads/2019/07/Copy-of-Untitled-2-1.png", isDualUse: true },
+    { name: "Nickel Alloy", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRES8lO2tB_5bKwsS7TANqqpn3pZvrTCikCJg&s", isDualUse: true },
     { name: "Fiber Optic Cable", image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=500", isDualUse: true },
     { name: "Vacuum Pump", image: "https://cbeuptime.com/wp-content/uploads/2015/03/industrial-vacuum-pump-compressor-picture-id1152748867.jpg", isDualUse: true },
     { name: "Titanium Rods", image: "https://m.media-amazon.com/images/I/71mI-+fS9EL._AC_UF1000,1000_QL80_.jpg", isDualUse: true },
@@ -112,4 +112,5 @@ function endGame() {
 
 // FAIL-SAFE: This makes sure the browser connects the button to the function
 window.startGame = startGame;
+
 window.handleSwipe = handleSwipe;
