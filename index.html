@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dual-Use Product Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* This ensures the hidden class works even if CSS fails to load */
+        .hidden { display: none !important; }
+    </style>
+</head>
+<body>
+
+    <div id="game-container">
+<div class="logo-outer">
+    <img src="images/logo2.png" alt="Deloitte Logo" id="logo">
+</div>
+        <div id="start-screen">
+            <h1>Dual-Use Challenge</h1>
+            <p>Can you spot the restricted goods?</p>
+            <p><strong>⬅️ Swipe Left:</strong> Not Dual-Use<br>
+               <strong>Swipe Right: ➡️</strong> Dual-Use</p>
+            <p>You have 60 seconds!</p>
+            <button class="btn-start" onclick="startGame()">START GAME</button>
+        </div>
+
+        <div id="game-content" class="hidden">
+            <div id="ui">
+                <div id="timer">Time: 60</div>
+                <div id="score">Score: 0</div>
+            </div>
+            
+            <div id="card">
+                <img id="product-img" src="" alt="Product">
+                <p id="product-name">Loading...</p>
+            </div>
+            
+            <div id="controls">
+                <button class="btn-left" onclick="handleSwipe(false)">⬅️ No</button>
+                <button class="btn-right" onclick="handleSwipe(true)">Yes ➡️</button>
+            </div>
+        </div>
+
+        <div id="results" class="hidden">
+            <h2>Game Over!</h2>
+            <p id="final-stats" style="white-space: pre-line; font-size: 1.2rem; margin: 20px 0;"></p>
+            <button class="btn-start" onclick="location.reload()">Try Again</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
